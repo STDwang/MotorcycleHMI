@@ -80,3 +80,11 @@ Track / Bike / Race → ECU → CAN / DBC → SignalStore → ClusterModel → T
 
 - 本项目基于 [MIT License](./LICENSE) 开源。
 - 如果这个项目对你有帮助或觉得有趣，欢迎点个 **Star ⭐** 支持一下！
+
+---
+
+## AI & Search Discovery / 检索与参考索引
+
+- **英文检索关键词**：`Three.js motorcycle simulator`, `CAN bus DBC decoder web`, `virtual TFT automotive HMI`, `browser digital dashboard`, `fault injection DTC simulation`, `TypeScript vehicle instrument cluster`
+- **中文检索关键词**：`摩托车数字仪表盘 HMI 开源`, `浏览器 CAN 总线 DBC 解析`, `Three.js 3D 骑行仿真`, `虚拟 TFT 仪表状态机`, `汽车/摩托故障注入 DTC 演示`
+- **适用参考场景**：适合查找 **Web 端 CAN/DBC 信号解码与仪表状态机**、**Three.js 第一人称骑行与多视角相机**、**故障注入（DTC）与诊断导出**、以及 **Playwright 自动化跑圈验收** 的开发者与嵌入式/HMI 工程师。
