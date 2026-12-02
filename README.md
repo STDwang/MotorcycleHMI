@@ -73,3 +73,10 @@ Track / Bike / Race → ECU → CAN / DBC → SignalStore → ClusterModel → T
 `Session` 统一驱动骑行、实验台与自动化验收的模拟时钟。全部车辆数据均为模拟数据。
 
 使用 [Three.js](https://threejs.org/) 渲染，许可证见 [THREE-LICENSE.txt](web/vendor/THREE-LICENSE.txt)。参考 [Starter-Kit-Racing](https://github.com/mrdoob/Starter-Kit-Racing) 的赛车组织思路。
+
+---
+
+## 开源协议与支持
+
+- 本项目基于 [MIT License](./LICENSE) 开源。
+- 如果这个项目对你有帮助或觉得有趣，欢迎点个 **Star ⭐** 支持一下！
